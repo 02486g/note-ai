@@ -1,0 +1,24 @@
+# 模型权重与缓存（不要提交，见 WORKFLOW.md）
+Retouch-models/
+*-models/
+*.onnx
+*.safetensors
+*.part
+
+# 用户文件：图片 / PDF / 字体只在运行时处理，不要提交
+# 确实要放 README 截图时，用 git add -f 单独加
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.heif
+*.ttf
+*.otf
+
+# 本地与工具记录
+.ipynb_checkpoints/
+__pycache__/
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
